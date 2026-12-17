@@ -1,7 +1,7 @@
 <h1 align="center">Enes Yavuzarslan</h1>
 
 <p align="center">
-  Bilgisayar Programcılığı Öğrencisi · Front-End Geliştirici · Siber Güvenlik Meraklısı
+  Bilgisayar Programcılığı Öğrencisi · Front-End Geliştirici · Siber Güvenlik 
 </p>
 
 <p align="center">
@@ -49,7 +49,6 @@ güvenlik bakış açısıyla birleştirip hem güzel hem güvenli web uygulamal
 ## Siber Güvenlik
 
 - 📓 [Siber güvenlik notlarım](NOTLAR_REPO_LINKI): terminal temellerinden web güvenliğine A'dan Z'ye çalışma notları
-- 🧪 TryHackMe ve Siber Vatan ödevlerinde uygulamalı pratik
 
 ### Sertifikalar
 
