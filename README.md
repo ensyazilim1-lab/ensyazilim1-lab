@@ -48,7 +48,7 @@ güvenlik bakış açısıyla birleştirip hem güzel hem güvenli web uygulamal
 
 ## Siber Güvenlik
 
-- 📓 [Siber güvenlik notlarım](NOTLAR_REPO_LINKI): terminal temellerinden web güvenliğine A'dan Z'ye çalışma notları
+- 📓[Cybersecurity Notes](https://github.com/ensyazilim1-lab/cybersecurity-notes): terminal temellerinden web güvenliğine A'dan Z'ye çalışma notları
 
 ### Sertifikalar
 
