@@ -1,39 +1,30 @@
 <div align="center">
 
-```text
-  ___ _ __   ___  ___ 
- / _ \ '_ \ / _ \/ __|
-|  __/ | | |  __/\__ \
- \___|_| |_|\___||___/
-```
+# enes
 
-**`computer programming` · `siber vatan` · `frontend dev`**
+**Computer Programming Student** · **Siber Vatan** · **Frontend & Web Security**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=flat-square&logo=linkedin&logoColor=00FF41)](BURAYA_LINKEDIN_LINKI)
-[![Medium](https://img.shields.io/badge/Medium-0D1117?style=flat-square&logo=medium&logoColor=00FF41)](BURAYA_MEDIUM_LINKI)
-[![Email](https://img.shields.io/badge/Email-0D1117?style=flat-square&logo=gmail&logoColor=00FF41)](mailto:BURAYA_MAIL_ADRESIN)
-[![Notes](https://img.shields.io/badge/Cybersecurity_Notes-0D1117?style=flat-square&logo=github&logoColor=00FF41)](https://github.com/ensyazilim1-lab/cybersecurity-notes)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-161B22?style=flat-square&logo=linkedin&logoColor=8B949E)](BURAYA_LINKEDIN_LINKI)
+[![Medium](https://img.shields.io/badge/Medium-161B22?style=flat-square&logo=medium&logoColor=8B949E)](BURAYA_MEDIUM_LINKI)
+[![Email](https://img.shields.io/badge/Email-161B22?style=flat-square&logo=gmail&logoColor=8B949E)](mailto:BURAYA_MAIL_ADRESIN)
+[![Notes](https://img.shields.io/badge/Notes-161B22?style=flat-square&logo=github&logoColor=3FB950)](https://github.com/ensyazilim1-lab/cybersecurity-notes)
 
 </div>
 
 ---
 
 ```yaml
-# ~/whoami
 role     : Computer Programming Student
-tracks   :
-  - Türkiye Siber Vatan Programı
-  - Frontend Development (Acun Medya Akademi)
-focus    : Web Security, Networking, Linux, Modern UI
-approach : Breaking to understand, building to defend.
+tracks   : Türkiye Siber Vatan Programı | Frontend (Acun Medya Akademi)
+stack    : HTML, CSS, Tailwind CSS, JavaScript, React, Git, GitHub
+security : Linux, Networking, Burp Suite, OWASP Top 10, XSS, SQLi, SQLMap, TryHackMe
+note     : Breaking to understand, building to defend.
 ```
 
 ---
 
-### Arsenal
+### Focus & Notes
 
-![Linux](https://img.shields.io/badge/Linux-0D1117?style=flat-square&logo=linux&logoColor=C9D1D9)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-0D1117?style=flat-square&logo=burpsuite&logoColor=C9D1D9)
-![TryHackMe](https://img.shields.io/badge/TryHackMe-0D1117?style=flat-square&logo=tryhackme&logoColor=C9D1D9)
-![OWASP](https://img.shields.io/badge/OWASP_Top_10-0D1117?style=flat-square&logo=owasp&logoColor=C9D1D9)
-![SQLMap](
+* **Notes:** [`cybersecurity-notes`](https://github.com/ensyazilim1-lab/cybersecurity-notes) — A to Z structured study notes from terminal basics and networking to web vulnerabilities.
+* **Labs:** Hands-on practice on TryHackMe & Siber Vatan assignments.
+* **Build:** Clean frontend interfaces with modern web tools.
